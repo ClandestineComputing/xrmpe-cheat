@@ -1,0 +1,113 @@
+﻿  stuff.c
+  main.c
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(9,18): warning C4047: ==: "void *" отличается по уровням косвенного обращения от "intptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(11,13): warning C4047: return: "intptr_t" отличается по уровням косвенного обращения от "void *"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(45,6): warning C4142: "unhook": неопасное переопределение типа
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(80,9): warning C4013: printf: нет определения; предполагается "extern" с возвратом типа "int"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(81,9): warning C4033: "trampolineHook" должен возвращать значение
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(97,33): warning C4028: формальный параметр 2 отличается от объявления
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(93,23): warning C4047: инициализация: "uintptr_t" отличается по уровням косвенного обращения от "void *"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(109,11): warning C4047: !=: "void *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(110,16): warning C4047: =: "char *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(137,51): warning C4047: функция: "const char *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(137,51): warning C4024: strncmp: различные типы для формального и фактического параметров 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(139,27): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(140,64): warning C4047: =: "uintptr_t" отличается по уровням косвенного обращения от "void *"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(165,54): warning C4047: функция: "const char *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(165,54): warning C4024: strncmp: различные типы для формального и фактического параметров 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(167,27): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(168,67): warning C4047: =: "uintptr_t" отличается по уровням косвенного обращения от "void *"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(336,22): warning C4047: !=: "void *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(390,42): warning C4022: memset: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(391,45): warning C4047: функция: "char *" отличается по уровням косвенного обращения от "uint32_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(391,45): warning C4024: strncpy_s: различные типы для формального и фактического параметров 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(392,19): warning C4047: инициализация: "char *" отличается по уровням косвенного обращения от "uint32_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(415,34): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(416,40): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(431,17): warning C4101: screenPosition: неиспользованная локальная переменная
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(445,23): warning C4244: =: преобразование "int" в "FLOAT", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(446,23): warning C4244: =: преобразование "int" в "FLOAT", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(447,23): warning C4244: =: преобразование "int" в "FLOAT", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(448,23): warning C4244: =: преобразование "int" в "FLOAT", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(449,34): warning C4244: функция: преобразование "int" в "FLOAT", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(460,22): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(460,29): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(460,36): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(460,43): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(463,20): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(463,23): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(463,26): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(463,29): warning C4244: функция: преобразование "float" в "int", возможна потеря данных
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(479,21): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(481,13): warning C4047: ==: "void *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(598,14): warning C4047: =: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(606,11): warning C4047: =: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(610,43): warning C4047: функция: "HMODULE" отличается по уровням косвенного обращения от "intptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(610,43): warning C4024: GetProcAddress: различные типы для формального и фактического параметров 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(610,16): warning C4047: =: "int (__cdecl *)(int *,const char *,size_t,const char *)" отличается по уровням косвенного обращения от "intptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(611,9): warning C4047: =: "void (__cdecl *)(const char *,...)" отличается по уровням косвенного обращения от "int"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(612,10): warning C4047: =: "void (__cdecl *)(void)" отличается по уровням косвенного обращения от "int"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(619,26): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(629,25): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(636,24): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(642,28): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(643,13): warning C4022: jnz2jmp: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(650,28): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(651,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(657,33): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(658,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(664,25): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(671,23): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(678,29): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(679,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(685,26): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(686,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(692,24): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(693,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(699,23): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(700,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(706,23): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(707,7): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(713,26): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(714,10): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(720,49): warning C4047: функция: "HMODULE" отличается по уровням косвенного обращения от "intptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(720,49): warning C4024: GetProcAddress: различные типы для формального и фактического параметров 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(721,36): warning C4022: trampolineHook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(724,32): warning C4022: memcpy: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(748,22): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(756,37): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(778,22): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(786,37): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(800,22): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(808,38): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(821,22): warning C4022: hook: несоответствие указателя для фактического параметра 1
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(829,36): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(934,35): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(935,30): warning C4047: !=: "void *" отличается по уровням косвенного обращения от "uintptr_t"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(949,30): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(950,30): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(953,41): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(954,43): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(955,49): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(957,43): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(960,28): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(961,33): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(962,23): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(963,20): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(966,35): warning C4022: unhook: несоответствие указателя для фактического параметра 2
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(597,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(599,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(600,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(601,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(602,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(603,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(604,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(605,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "HMODULE"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(720,14): warning C4047: инициализация: "intptr_t" отличается по уровням косвенного обращения от "FARPROC"
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\main.c(736,35): warning C4305: инициализация: усечение из "double" в "const float"
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\zyad\Documents\My Cheat Tables\stalnet\stuff.c(95): warning C4715: trampolineHook: значение возвращается не при всех путях выполнения
+  All 31 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  stalnet.vcxproj -> C:\Users\zyad\Documents\My Cheat Tables\stalnet\Release\stalnet.dll
